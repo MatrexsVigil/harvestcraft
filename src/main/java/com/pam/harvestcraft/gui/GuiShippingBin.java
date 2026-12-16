@@ -1,5 +1,7 @@
 package com.pam.harvestcraft.gui;
 
+import net.minecraft.client.resources.I18n;
+
 import org.lwjgl.input.Keyboard;
 import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL12;
@@ -75,7 +77,7 @@ public class GuiShippingBin extends GuiContainer {
 	}
 
 	protected void drawGuiContainerForegroundLayer(int par1, int par2) {
-		this.fontRenderer.drawString("Inventory", 8, (ySize - 96) + 13, 4210752);
+		this.fontRenderer.drawString(I18n.format("container.inventory"), 8, (ySize - 96) + 13, 4210752);
 
 		GL11.glPushMatrix();
 		RenderHelper.enableGUIStandardItemLighting();

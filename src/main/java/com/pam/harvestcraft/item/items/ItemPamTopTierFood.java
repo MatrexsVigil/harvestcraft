@@ -87,7 +87,7 @@ public class ItemPamTopTierFood extends ItemFood {
     public void addInformation(ItemStack stack, @Nullable World worldIn, List<String> tooltip, ITooltipFlag flagIn)
     {
         super.addInformation(stack, worldIn, tooltip, flagIn);
-        tooltip.add(TextFormatting.GOLD + "Top Tier Food: Always Edible: Buffs Player");
+        tooltip.add(TextFormatting.GOLD + I18n.format("harvestcraft.tooltip.toptier"));
     }
 
 }

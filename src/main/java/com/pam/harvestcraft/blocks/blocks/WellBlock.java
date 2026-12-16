@@ -1,5 +1,7 @@
 package com.pam.harvestcraft.blocks.blocks;
 
+import net.minecraft.client.resources.I18n;
+
 import java.util.List;
 
 import javax.annotation.Nullable;
@@ -46,7 +48,7 @@ public class WellBlock extends Block {
 	    public void addInformation(ItemStack stack, @Nullable World worldIn, List<String> tooltip, ITooltipFlag flagIn)
 	    {
 	        super.addInformation(stack, worldIn, tooltip, flagIn);
-	        tooltip.add(TextFormatting.GOLD + "Oh, maybe not very useful. - Sjin");
+	        tooltip.add(TextFormatting.GOLD + I18n.format("harvestcraft.quote.well"));
 	    }
 
 	

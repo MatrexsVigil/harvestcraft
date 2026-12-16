@@ -1,5 +1,7 @@
 package com.pam.harvestcraft.item.items;
 
+import net.minecraft.client.resources.I18n;
+
 import java.util.List;
 
 import javax.annotation.Nullable;
@@ -25,7 +27,7 @@ public class ItemPamTool extends Item {
     	if(this == ItemRegistry.potItem)
     	{
     		super.addInformation(stack, worldIn, tooltip, flagIn);
-            tooltip.add(TextFormatting.GOLD + "How do I make a pot, Pam?! - Lewis");
+            tooltip.add(TextFormatting.GOLD + I18n.format("harvestcraft.quote.pot"));
     	}
         
     }

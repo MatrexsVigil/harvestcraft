@@ -1,5 +1,7 @@
 package com.pam.harvestcraft.tileentities;
 
+import net.minecraft.util.text.TextComponentTranslation;
+
 import javax.annotation.Nonnull;
 
 import net.minecraft.block.state.IBlockState;
@@ -7,7 +9,6 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.text.ITextComponent;
-import net.minecraft.util.text.TextComponentString;
 import net.minecraft.world.World;
 
 public class TileEntityMarket extends TileEntity implements ITileCheckInteract {
@@ -20,7 +21,7 @@ public class TileEntityMarket extends TileEntity implements ITileCheckInteract {
 
 	@Override
 	public ITextComponent getDisplayName() {
-		return new TextComponentString("Market");
+		return new TextComponentTranslation("harvestcraft.gui.market");
 	}
 
 	@Override
