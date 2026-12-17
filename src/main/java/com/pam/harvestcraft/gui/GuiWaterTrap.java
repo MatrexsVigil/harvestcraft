@@ -18,7 +18,7 @@ public class GuiWaterTrap extends GuiContainer {
 
     @Override
     protected void drawGuiContainerForegroundLayer(int mouseX, int mouseY) {
-        fontRenderer.drawString("Water Trap", 8, 8, 4210752);
+        fontRenderer.drawString(I18n.format("harvestcraft.gui.watertrap"), 8, 8, 4210752);
         fontRenderer.drawString(I18n.format("container.inventory"), 8, ySize - 96 + 4, 4210752);
     }
 
